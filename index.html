@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Mapa SIG - Leaflet</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <div id="map-container">
+      <div id="map"></div>
+      <div id="home-button" title="Vista General"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></div>
+    </div>
+    <div class="sidebar">
+      <div class="search-container">
+        <input type="text" id="department-search" placeholder="Buscar departamento...">
+      </div>
+      <h3>Radio Bases por Operador</h3>
+      <div class="chart-toggle">
+        <button id="bar-chart-btn" class="active">Barras</button>
+        <button id="pie-chart-btn">Pastel</button>
+      </div>
+      <canvas id="operatorChart"></canvas>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
